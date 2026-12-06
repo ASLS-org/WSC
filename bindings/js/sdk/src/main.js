@@ -76,7 +76,7 @@ export * from './wsc.utils.js';
 
 // ─── Version ──────────────────────────────────────────────────────────────────
 
-export const WSC_VERSION = '1.0.0';
+export const WSC_VERSION = '1.1.0';
 
 export const WSC_INFO = {
   version: WSC_VERSION,
