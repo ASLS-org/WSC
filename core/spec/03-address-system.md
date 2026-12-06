@@ -199,7 +199,7 @@ When no registered token exists for a target, use the `CUSTOM` token (`0xFE`) fo
 
 ```
 path:  lighting.custom.house_lights_on
-wire:  0x01 [LIGHTING]  0xFE [0x10] [house_lights_on…]  0x00
+wire:  0x01 [LIGHTING]  0xFE [0x0F] [house_lights_on…]  0x00
 ```
 
 If a standard token is later assigned for the concept, the custom string can be migrated without a protocol version bump.
