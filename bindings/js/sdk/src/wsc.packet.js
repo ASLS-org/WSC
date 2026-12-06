@@ -20,7 +20,7 @@ import { WscAddress } from './wsc.address.js';
 // ─── Protocol Identity ────────────────────────────────────────────────────────
 
 const MAGIC = new Uint8Array([0x57, 0x53, 0x43, 0x21]); // "WSC!"
-const VERSION = new Uint8Array([1, 0, 0]);
+const VERSION = new Uint8Array([1, 1, 0]);
 const HEADER_SIZE = 19; // bytes
 const ID_MIN = 0x00000001;
 const ID_MAX = 0xFFFFFFFF;

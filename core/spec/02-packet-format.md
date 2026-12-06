@@ -38,7 +38,7 @@ Every WSC packet consists of three consecutive regions. All multi-byte integer f
 | Offset | Size | Field | Description |
 |---|---|---|---|
 | 0 | 4 B | `magic` | `0x57 0x53 0x43 0x21` — ASCII `WSC!` |
-| 4 | 3 B | `version` | `[u8 major, u8 minor, u8 patch]` — currently `[1, 0, 0]` |
+| 4 | 3 B | `version` | `[u8 major, u8 minor, u8 patch]` — currently `[1, 1, 0]` |
 | 7 | 2 B | `type` | Message type identifier (see [Message Types](04-message-types.md)) |
 | 9 | 2 B | `flags` | Bitmask controlling routing and delivery (see §Flags) |
 | 11 | 4 B | `id` | Packet sequence ID, range `[0x00000001, 0xFFFFFFFF]`, wraps to `1` on overflow |
@@ -113,7 +113,7 @@ The Transport Descriptor (TD) immediately follows the payload. Its byte length i
 ```
 ── Header (19 B) ─────────────────────────────────────────────────
 57 53 43 21        magic            "WSC!"
-01 00 00           version          1.0.0
+01 01 00           version          1.1.0
 10 00              type             STREAM_CHANNELS (0x1000)
 C0 00              flags            TR=1, GW=1 (0xC000)
 00 00 00 01        id               1
